@@ -30,13 +30,13 @@ export default function Home() {
     </div>
 {/* <BalloonGame words={["بابا", "ناب", "بار", "باد", "بام", "باران", "بَد", "بَم", "بَر", "بُرد", "دار", "داد", "دَر", "دُر", "مادَر", "دارَم", "دارَد","مامان", "نام", "نان", "مَن", "نَم", "مار", "رَم", "نَرم"]} rounds={20}/>     */}
     {/* <BrokenGlass/> */}
-        {/* <SylabeWords/> */}
+        <SylabeWords/>
       {/* <ObjectSentenceGame/> */}
       {/* <SentenceObjecحروفt/> */}
       {/* <TypingImageText/> */}
       {/* <WordFlipBox/> */}
       {/* <SentenceBuilder/> */}
-      {/* <BalloonGame/> */}
+      <BalloonGame/>
       {/* <VideoCard
         title="قصه کوتاه امروز"
         description="متن فارسی داستان زیر را بخوانید."
@@ -45,9 +45,9 @@ export default function Home() {
     <StoryPage3 groupKey="alefba" wantedTitle="اَسب" />
       <div className="container text-center my-5">
         {/* <div className="bg-warning h5 p-4"> لطفا بچه ها کلمات زیر را بخوانند و از روی آن یکبار بنویسند.</div> */}
-        <WordHouseGame/>
+        {/* <WordHouseGame/> */}
       </div>
-    <WordGameWithCategories initialCategory="فروشگاه" />
+    {/* <WordGameWithCategories initialCategory="فروشگاه" /> */}
     {/* <SyllableAppwithCategory category="ق"/> */}
     {/* <MatchingLettersPicturs/> */}
     {/* <BouncingBalls/> */}

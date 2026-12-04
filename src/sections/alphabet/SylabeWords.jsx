@@ -219,30 +219,50 @@ export const SylabeWords = () => {
 
   // ],
   //   },
-    {
-        // buttonTargetId:"testSylabe2",
-        id:2,
-        titleHead:"تا حرف س بخوانیم",
-        titleColor:"rgb(58, 86, 210)",
-        sylabelBg:"rgb(36, 113, 190)",
-        sentenceRow : [
-        [{word:"آسِمان",syla:"آ+سِ+مان"},{word:"اَبر",syla:""},{word:"دارَد.",syla:"دا+رَد"}],
-        // [{word:"تو",syla:""},{word:"دَر",syla:""},{word:"سَبَد",syla:"سَ+بَد"},{word:"توت",syla:""},{word:"داری.",syla:"دا+ری"}],
-        [{word:"سارا",syla:"سا+را"},{word:"با",syla:""},{word:"اَدَب",syla:"اَ+دَب"},{word:"اَست.",syla:""}],
-        [{word:"توت",syla:""},{word:"سَرد",syla:""},,{word:"اَست.",syla:""}],
-        // [{word:"دِرَخت",syla:"دِ+رَخت"},{word:"سَبز",syla:""},{word:"اَست.",syla:""}],
-        [{word:"دارا",syla:"دا+را"},{word:"سَردَرد",syla:"سَر+دَرد"},{word:"دارَد.",syla:"دا+رَد"}],
-        [{word:"بابا",syla:"با+با"},{word:"بادام",syla:"با+دام"},{word:"داد.",syla:"داد"}],
-        [{word:"بَم",syla:"بَم"},{word:"آباد",syla:"آ+باد"},{word:"باد.",syla:"باد"}],
-        [{word:"اَسَد",syla:"اَ+سَد"},{word:"با",syla:""},{word:"اَسب",syla:"اَ+سب"},{word:"آمد.",syla:"آ+مَد"}],
-        [{word:"داماد",syla:"دا+ماد"},{word:"با",syla:""},{word:"اَدَب",syla:"اَ+دَب"},{word:"آمد.",syla:"آ+مَد"}],
-        [{word:"سام",syla:"سام"},{word:"آدامِس",syla:"آ+دا+مِس"},{word:"داد.",syla:"داد"}],
-        [{word:"بابا",syla:"با+با"},{word:"با",syla:""},{word:"داس",syla:"داس"},{word:"آمد.",syla:"آ+مَد"}],
-        [{word:"داماد",syla:"دا+ماد"},{word:"بادام",syla:"با+دام"},{word:"با",syla:""},{word:"سَبَد",syla:"سَ+بَد"},{word:"داد.",syla:"داد"}],
-        [{word:"سام",syla:"سام"},{word:"با",syla:""},{word:"داماد",syla:"دا+ماد"},{word:"آمد.",syla:"آ+مَد"}],
-        ]
-    },
-
+    // {
+    //     // buttonTargetId:"testSylabe2",
+    //     id:2,
+    //     titleHead:"تا حرف س بخوانیم",
+    //     titleColor:"rgb(58, 86, 210)",
+    //     sylabelBg:"rgb(36, 113, 190)",
+    //     sentenceRow : [
+    //     [{word:"آسِمان",syla:"آ+سِ+مان"},{word:"اَبر",syla:""},{word:"دارَد.",syla:"دا+رَد"}],
+    //     // [{word:"تو",syla:""},{word:"دَر",syla:""},{word:"سَبَد",syla:"سَ+بَد"},{word:"توت",syla:""},{word:"داری.",syla:"دا+ری"}],
+    //     [{word:"سارا",syla:"سا+را"},{word:"با",syla:""},{word:"اَدَب",syla:"اَ+دَب"},{word:"اَست.",syla:""}],
+    //     [{word:"توت",syla:""},{word:"سَرد",syla:""},,{word:"اَست.",syla:""}],
+    //     // [{word:"دِرَخت",syla:"دِ+رَخت"},{word:"سَبز",syla:""},{word:"اَست.",syla:""}],
+    //     [{word:"دارا",syla:"دا+را"},{word:"سَردَرد",syla:"سَر+دَرد"},{word:"دارَد.",syla:"دا+رَد"}],
+    //     [{word:"بابا",syla:"با+با"},{word:"بادام",syla:"با+دام"},{word:"داد.",syla:"داد"}],
+    //     [{word:"بَم",syla:"بَم"},{word:"آباد",syla:"آ+باد"},{word:"باد.",syla:"باد"}],
+    //     [{word:"اَسَد",syla:"اَ+سَد"},{word:"با",syla:""},{word:"اَسب",syla:"اَ+سب"},{word:"آمد.",syla:"آ+مَد"}],
+    //     [{word:"داماد",syla:"دا+ماد"},{word:"با",syla:""},{word:"اَدَب",syla:"اَ+دَب"},{word:"آمد.",syla:"آ+مَد"}],
+    //     [{word:"سام",syla:"سام"},{word:"آدامِس",syla:"آ+دا+مِس"},{word:"داد.",syla:"داد"}],
+    //     [{word:"بابا",syla:"با+با"},{word:"با",syla:""},{word:"داس",syla:"داس"},{word:"آمد.",syla:"آ+مَد"}],
+    //     [{word:"داماد",syla:"دا+ماد"},{word:"بادام",syla:"با+دام"},{word:"با",syla:""},{word:"سَبَد",syla:"سَ+بَد"},{word:"داد.",syla:"داد"}],
+    //     [{word:"سام",syla:"سام"},{word:"با",syla:""},{word:"داماد",syla:"دا+ماد"},{word:"آمد.",syla:"آ+مَد"}],
+    //     ]
+    // },
+{
+    // buttonTargetId:"testSylabe3",
+    id:12,
+    titleHead:"تا حرف ک بخوانیم",
+    titleColor:"rgb(210, 121, 58)",
+    sylabelBg:"rgb(205, 166, 76)",
+    sentenceRow : [
+        [{word:"مَن",syla:""},{word:"یِک",syla:""},{word:"کِتاب",syla:"کِ+تاب"},{word:"دارَم.",syla:"دا+رَم"}],
+        [{word:"کَریم",syla:"کَ+ریم"},{word:"یِک",syla:""},{word:"کِتاب",syla:"کِ+تاب"},{word:"دارَد.",syla:"دا+رَد"}],
+        [{word:"کَریم",syla:"کَ+ریم"},{word:"دَر",syla:""},{word:"را",syla:""},{word:"بَست.",syla:""}],
+        [{word:"مَن",syla:""},{word:"کَریم",syla:"کَ+ریم"},{word:"را",syla:""},{word:"دیدَم.",syla:"دی+دَم"}],
+        [{word:"کَریم",syla:"کَ+ریم"},{word:"مَن",syla:""},{word:"را",syla:""},{word:"دید.",syla:""}],
+        [{word:"کِتاب",syla:"کِ+تاب"},{word:"دَر",syla:""},{word:"دَستِ",syla:""},{word:"مَن",syla:""},{word:"اَست.",syla:""}],
+        [{word:"کِتاب",syla:"کِ+تاب"},{word:"دَر",syla:""},{word:"دَستِ",syla:""},{word:"کَریم",syla:"کَ+ریم"},{word:"اَست.",syla:""}],
+        [{word:"مَن",syla:""},{word:"کَمی",syla:"کَ+می"},{word:"نان",syla:""},{word:"دارَم.",syla:"دا+رَم"}],
+        [{word:"کَریم",syla:"کَ+ریم"},{word:"کَمی",syla:"کَ+می"},{word:"نان",syla:""},{word:"دارَد.",syla:"دا+رَد"}],
+        [{word:"مَن",syla:""},{word:"یِک",syla:""},{word:"کَمان",syla:"کَ+مان"},{word:"دارَم.",syla:"دا+رَم"}],
+        [{word:"کَریم",syla:"کَ+ریم"},{word:"یِک",syla:""},{word:"کَمان",syla:"کَ+مان"},{word:"دارَد.",syla:"دا+رَد"}],
+        [{word:"مَن",syla:""},{word:"کَباب",syla:"کَ+باب"},{word:"دارَم.",syla:"دا+رَم"}],
+    ]
+},
   ];
 
   const currentDataset = datasets.find((ds) => ds.id === selectedDatasetId) || datasets[0];
