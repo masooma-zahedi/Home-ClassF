@@ -2,7 +2,9 @@ import React, { useState, useEffect, useCallback } from 'react';
 
 const wordCategories = {
   // "حرف غ":["غَذا","باغ","غُرور","غُروب","غار","غَریب","غُرِش","غَضَب","باغدار",],
-  "کلمات با ی": ["یَک", "یاد", "یار", "یاس", "مَنی", "مِریم", "مَردی", "بَری", "دَری", "دَریا", "سَری", "تَری", "بَستَنی", "دَستبَند"]
+  "کلمات با ی": ["یَک", "یاد", "یار", "یاس", "مَنی", "مِریم", "مَردی", "بَری", "دَری", "دَریا", "سَری", "تَری", "بَستَنی", "دَستبَند"],
+  "حرف و": ["او", "مو", "بو", "دو", "تو", "نو", "دود", "رود", "تور", "دور", "نور", "سود", "بود", "نَبود", "بُرو", "نَرو", "نوبَت", "ِبوی", "ِموی", "ِروی", "ِتوی", "کودَک", "دوربین"],
+
 };
 
 const getRandomColor = () => {
@@ -11,7 +13,7 @@ const getRandomColor = () => {
 };
 
 const WordFlipBox = () => {
-  const [selectedCategory, setSelectedCategory] = useState('حرف غ');
+  const [selectedCategory, setSelectedCategory] = useState( 'حرف و');
   const [words, setWords] = useState(wordCategories[selectedCategory]);
   const [currentWord, setCurrentWord] = useState('');
   const [isSpinning, setIsSpinning] = useState(true);

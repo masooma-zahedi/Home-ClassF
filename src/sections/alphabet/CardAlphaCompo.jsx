@@ -333,17 +333,17 @@ export let infoCard = [
     //     longSoundPic:`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/10-19-ه-long.jpg`,
     //     longSoundId:"letterHaa-3"
     // },
-    // {
-    //     mainPic:`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/10-14-24-و.jpg`,
-    //     title:"حرف و ",
-    //     picFinger:`https://thumbs.dreamstime.com/b/cartoon-illustration-violin-musical-notes-watercolor-paint-white-background-graphic-element-depicts-orchestra-string-367411821.jpg`,
-    //     examplePic:[`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/exampleAlpha/11-1-1-و.png`,`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/exampleAlpha/11-1-2-و.png`,`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/exampleAlpha/11-1-3-و.png`,`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/exampleAlpha/11-1-4-و.png`,],
-    //     examplePicId:"exampleWaw-1",
-    //     shortSoundPic:`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/11-05-9-و-short.jpg`,
-    //     shortSoundId:"letterWaw-2",
-    //     longSoundPic:`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/10-19-و-long.jpg`,
-    //     longSoundId:"letterWaw-3"
-    // },
+    {
+        mainPic:`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/10-14-24-و.jpg`,
+        title:"حرف و ",
+        picFinger:`https://thumbs.dreamstime.com/b/cartoon-illustration-violin-musical-notes-watercolor-paint-white-background-graphic-element-depicts-orchestra-string-367411821.jpg`,
+        examplePic:[`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/exampleAlpha/11-1-1-و.png`,`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/exampleAlpha/11-1-2-و.png`,`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/exampleAlpha/11-1-3-و.png`,`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/exampleAlpha/11-1-4-و.png`,],
+        examplePicId:"exampleWaw-1",
+        shortSoundPic:`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/11-05-9-و-short.jpg`,
+        shortSoundId:"letterWaw-2",
+        longSoundPic:`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/10-19-و-long.jpg`,
+        longSoundId:"letterWaw-3"
+    },
     {
         mainPic:`${process.env.PUBLIC_URL}/images/assetAlpha/cardAlpha/10-14-24-ی.jpg`,
         title:"حرف ی ",
